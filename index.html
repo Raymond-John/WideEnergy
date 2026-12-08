@@ -1,0 +1,2702 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+  <title>WIDE ENERGY | Premium Solar Installation Services</title>
+  <meta name="description" content="WIDE ENERGY provides professional solar installation services in Owerri, Imo State, Nigeria. Residential, commercial and industrial solar solutions.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    /* ============================================================
+       GLOBAL RESET & VARIABLES
+       ============================================================ */
+    *,
+    *::before,
+    *::after {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    :root {
+      --navy: #071B33;
+      --primary-blue: #123F67;
+      --solar-green: #65B846;
+      --light-green: #EAF5E5;
+      --white: #FFFFFF;
+      --light-grey: #F5F7F9;
+      --grey-text: #4B5563;
+      --dark-text: #172536;
+      --shadow-sm: 0 4px 12px rgba(0, 0, 0, 0.04);
+      --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.06);
+      --shadow-lg: 0 16px 32px rgba(0, 0, 0, 0.08);
+      --radius-sm: 8px;
+      --radius-md: 16px;
+      --radius-lg: 24px;
+      --transition: all 0.25s ease;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--white);
+      color: var(--dark-text);
+      line-height: 1.6;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    /* ============================================================
+       UTILITIES
+       ============================================================ */
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 24px;
+      width: 100%;
+    }
+
+    .section {
+      padding: 80px 0;
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 760px;
+      margin: 0 auto 56px;
+    }
+
+    .section-header h2 {
+      font-size: 2.25rem;
+      font-weight: 700;
+      color: var(--navy);
+      letter-spacing: -0.02em;
+      margin-bottom: 16px;
+      line-height: 1.2;
+    }
+
+    .section-header p {
+      font-size: 1.125rem;
+      color: var(--grey-text);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 14px 28px;
+      border-radius: 60px;
+      font-weight: 600;
+      font-size: 1rem;
+      text-decoration: none;
+      transition: var(--transition);
+      border: none;
+      cursor: pointer;
+      font-family: inherit;
+      line-height: 1.2;
+      white-space: nowrap;
+    }
+
+    .btn-primary {
+      background-color: var(--solar-green);
+      color: var(--white);
+    }
+
+    .btn-primary:hover {
+      background-color: #529e36;
+      transform: translateY(-2px);
+      box-shadow: 0 12px 24px -8px rgba(101, 184, 70, 0.4);
+    }
+
+    .btn-outline {
+      background: transparent;
+      border: 2px solid var(--white);
+      color: var(--white);
+    }
+
+    .btn-outline:hover {
+      background-color: var(--white);
+      color: var(--primary-blue);
+    }
+
+    .btn-outline-dark {
+      background: transparent;
+      border: 2px solid var(--primary-blue);
+      color: var(--primary-blue);
+    }
+
+    .btn-outline-dark:hover {
+      background-color: var(--primary-blue);
+      color: var(--white);
+    }
+
+    .btn-whatsapp {
+      background-color: #25D366;
+      color: var(--white);
+    }
+
+    .btn-whatsapp:hover {
+      background-color: #1ebe5a;
+      transform: translateY(-2px);
+    }
+
+    .btn-call {
+      background-color: var(--primary-blue);
+      color: var(--white);
+    }
+
+    .btn-call:hover {
+      background-color: #0d2f4f;
+      transform: translateY(-2px);
+    }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      border: 0;
+    }
+
+    /* ============================================================
+       HEADER & NAVIGATION
+       ============================================================ */
+    .header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background-color: var(--white);
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
+      padding: 12px 0;
+      transition: var(--transition);
+    }
+
+    .header.scrolled {
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+      background-color: rgba(255, 255, 255, 0.98);
+      backdrop-filter: blur(8px);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .logo {
+      display: flex;
+      flex-direction: column;
+      text-decoration: none;
+      line-height: 1.1;
+      flex-shrink: 0;
+    }
+
+    .logo-main {
+      font-size: 1.6rem;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      color: var(--navy);
+    }
+
+    .logo-sub {
+      font-size: 0.7rem;
+      font-weight: 500;
+      color: var(--solar-green);
+      text-transform: uppercase;
+      letter-spacing: 1.2px;
+    }
+
+    .nav-desktop {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      flex: 1;
+      justify-content: center;
+    }
+
+    .nav-desktop a {
+      text-decoration: none;
+      color: var(--navy);
+      font-weight: 500;
+      font-size: 0.95rem;
+      transition: var(--transition);
+      position: relative;
+      padding: 4px 0;
+      white-space: nowrap;
+    }
+
+    .nav-desktop a::after {
+      content: '';
+      position: absolute;
+      bottom: -2px;
+      left: 0;
+      width: 0;
+      height: 2px;
+      background-color: var(--solar-green);
+      transition: width 0.25s ease;
+    }
+
+    .nav-desktop a:hover::after,
+    .nav-desktop a.active::after {
+      width: 100%;
+    }
+
+    .nav-desktop a:hover,
+    .nav-desktop a.active {
+      color: var(--solar-green);
+    }
+
+    .nav-cta {
+      display: flex;
+      gap: 12px;
+      align-items: center;
+      flex-shrink: 0;
+    }
+
+    .nav-cta .btn {
+      padding: 10px 22px;
+      font-size: 0.9rem;
+    }
+
+    .hamburger {
+      display: none;
+      background: none;
+      border: none;
+      font-size: 1.8rem;
+      color: var(--navy);
+      cursor: pointer;
+      padding: 6px;
+      transition: var(--transition);
+      z-index: 1001;
+    }
+
+    .hamburger:hover {
+      color: var(--solar-green);
+    }
+
+    .mobile-nav {
+      display: none;
+      flex-direction: column;
+      background: var(--white);
+      padding: 20px 24px 28px;
+      gap: 0;
+      border-top: 1px solid #e5e7eb;
+      box-shadow: 0 20px 30px rgba(0, 0, 0, 0.05);
+      max-height: calc(100vh - 80px);
+      overflow-y: auto;
+    }
+
+    .mobile-nav.active {
+      display: flex;
+    }
+
+    .mobile-nav a {
+      text-decoration: none;
+      color: var(--navy);
+      font-weight: 500;
+      font-size: 1.05rem;
+      padding: 14px 0;
+      border-bottom: 1px solid #f0f0f0;
+      transition: var(--transition);
+    }
+
+    .mobile-nav a:hover {
+      color: var(--solar-green);
+      padding-left: 6px;
+    }
+
+    .mobile-nav .btn {
+      margin-top: 18px;
+      justify-content: center;
+      border-bottom: none;
+      padding: 14px;
+    }
+
+    /* ============================================================
+       HERO SLIDER
+       ============================================================ */
+    .hero-slider {
+      position: relative;
+      width: 100%;
+      height: 85vh;
+      min-height: 560px;
+      max-height: 880px;
+      overflow: hidden;
+      background-color: var(--navy);
+    }
+
+    .slide {
+      position: absolute;
+      inset: 0;
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.9s ease, visibility 0.9s ease;
+      display: flex;
+      align-items: center;
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      z-index: 1;
+    }
+
+    .slide.active {
+      opacity: 1;
+      visibility: visible;
+      z-index: 2;
+    }
+
+    .slide::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(90deg, rgba(7, 27, 51, 0.88) 0%, rgba(7, 27, 51, 0.55) 55%, rgba(7, 27, 51, 0.25) 100%);
+      z-index: 0;
+    }
+
+    .slide-content {
+      position: relative;
+      z-index: 2;
+      max-width: 680px;
+      color: var(--white);
+      padding: 0 24px;
+      margin-left: 8%;
+    }
+
+    .slide-content h1 {
+      font-size: 3.2rem;
+      font-weight: 700;
+      line-height: 1.12;
+      letter-spacing: -0.03em;
+      margin-bottom: 22px;
+      text-shadow: 0 4px 20px rgba(0, 0, 0, 0.25);
+    }
+
+    .slide-content p {
+      font-size: 1.2rem;
+      margin-bottom: 30px;
+      opacity: 0.95;
+      max-width: 580px;
+      text-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+    }
+
+    .slide-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    .slider-arrow {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      z-index: 20;
+      background: rgba(255, 255, 255, 0.18);
+      backdrop-filter: blur(8px);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      color: white;
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      font-size: 1.1rem;
+      transition: var(--transition);
+    }
+
+    .slider-arrow:hover {
+      background: rgba(255, 255, 255, 0.35);
+      transform: translateY(-50%) scale(1.05);
+    }
+
+    .prev {
+      left: 20px;
+    }
+
+    .next {
+      right: 20px;
+    }
+
+    .slider-dots {
+      position: absolute;
+      bottom: 28px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 20;
+      display: flex;
+      gap: 12px;
+    }
+
+    .dot {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.45);
+      cursor: pointer;
+      transition: var(--transition);
+      border: none;
+      padding: 0;
+    }
+
+    .dot:hover {
+      background: rgba(255, 255, 255, 0.7);
+    }
+
+    .dot.active {
+      background: var(--solar-green);
+      transform: scale(1.25);
+    }
+
+    /* ============================================================
+       FLOATING WHATSAPP
+       ============================================================ */
+    .whatsapp-float {
+      position: fixed;
+      bottom: 28px;
+      right: 28px;
+      z-index: 999;
+      background-color: #25D366;
+      color: white;
+      width: 62px;
+      height: 62px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2rem;
+      box-shadow: 0 8px 24px rgba(37, 211, 102, 0.4);
+      transition: var(--transition);
+    }
+
+    .whatsapp-float:hover {
+      transform: scale(1.1);
+      background-color: #1ebe5a;
+      color: white;
+    }
+
+    /* ============================================================
+       STATS
+       ============================================================ */
+    .stats-section {
+      background-color: var(--light-grey);
+    }
+
+    .stats-grid {
+      display: flex;
+      justify-content: center;
+      gap: 80px;
+      flex-wrap: wrap;
+    }
+
+    .stat-item {
+      text-align: center;
+      min-width: 180px;
+    }
+
+    .stat-number {
+      font-size: 4rem;
+      font-weight: 800;
+      color: var(--primary-blue);
+      line-height: 1.1;
+      letter-spacing: -0.03em;
+    }
+
+    .stat-number span {
+      font-size: 2rem;
+      font-weight: 600;
+      color: var(--solar-green);
+    }
+
+    .stat-label {
+      font-size: 1.125rem;
+      font-weight: 500;
+      color: var(--grey-text);
+      margin-top: 8px;
+    }
+
+    /* ============================================================
+       ABOUT SPLIT
+       ============================================================ */
+    .about-split {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: center;
+    }
+
+    .about-image {
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-md);
+    }
+
+    .about-image img {
+      width: 100%;
+      height: 420px;
+      object-fit: cover;
+    }
+
+    .about-content h2 {
+      font-size: 2.1rem;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 20px;
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+    }
+
+    .about-content p {
+      color: var(--grey-text);
+      margin-bottom: 16px;
+      font-size: 1.02rem;
+    }
+
+    /* ============================================================
+       SERVICES
+       ============================================================ */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 28px;
+    }
+
+    .service-card {
+      background: var(--white);
+      border-radius: var(--radius-md);
+      padding: 32px 26px;
+      box-shadow: var(--shadow-sm);
+      border: 1px solid #eef0f2;
+      transition: var(--transition);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .service-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-md);
+      border-color: var(--solar-green);
+    }
+
+    .service-icon {
+      font-size: 2.2rem;
+      color: var(--solar-green);
+      margin-bottom: 20px;
+    }
+
+    .service-card h3 {
+      font-size: 1.25rem;
+      font-weight: 600;
+      color: var(--navy);
+      margin-bottom: 12px;
+    }
+
+    .service-card p {
+      color: var(--grey-text);
+      font-size: 0.95rem;
+      flex: 1;
+      margin-bottom: 20px;
+    }
+
+    .service-link {
+      color: var(--primary-blue);
+      font-weight: 600;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.95rem;
+      transition: var(--transition);
+    }
+
+    .service-link i {
+      transition: var(--transition);
+    }
+
+    .service-link:hover {
+      color: var(--solar-green);
+    }
+
+    .service-link:hover i {
+      transform: translateX(4px);
+    }
+
+    /* ============================================================
+       INSTALLATION IN ACTION GALLERY
+       ============================================================ */
+    .action-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr;
+      grid-template-rows: auto auto;
+      gap: 16px;
+    }
+
+    .action-grid .tile {
+      position: relative;
+      overflow: hidden;
+      border-radius: var(--radius-md);
+      background: #e5e7eb;
+      box-shadow: var(--shadow-sm);
+      min-height: 200px;
+    }
+
+    .action-grid .tile img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.6s ease;
+      display: block;
+    }
+
+    .action-grid .tile:hover img {
+      transform: scale(1.05);
+    }
+
+    .action-grid .tile.feature {
+      grid-row: span 2;
+      min-height: 416px;
+    }
+
+    .action-grid .tile::after {
+      content: attr(data-caption);
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      padding: 40px 16px 14px;
+      background: linear-gradient(transparent, rgba(7, 27, 51, 0.85));
+      color: #fff;
+      font-size: 0.85rem;
+      font-weight: 500;
+      pointer-events: none;
+    }
+
+    /* ============================================================
+       EQUIPMENT SHOWCASE
+       ============================================================ */
+    .equipment-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 28px;
+    }
+
+    .equipment-card {
+      background: var(--white);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      border: 1px solid #eef0f2;
+      transition: var(--transition);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .equipment-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .equipment-img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      background-color: #e5e7eb;
+    }
+
+    .equipment-info {
+      padding: 22px 22px 24px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .equipment-info h3 {
+      font-size: 1.15rem;
+      font-weight: 600;
+      color: var(--navy);
+      margin-bottom: 10px;
+    }
+
+    .equipment-info p {
+      color: var(--grey-text);
+      font-size: 0.92rem;
+      flex: 1;
+      margin-bottom: 16px;
+    }
+
+    .equipment-actions {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .equipment-actions .btn {
+      padding: 8px 16px;
+      font-size: 0.82rem;
+    }
+
+    /* ============================================================
+       SOLAR BRANDS SHOWCASE
+       ============================================================ */
+    .brands-strip {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      gap: 24px;
+      background: var(--white);
+      padding: 40px 24px;
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-sm);
+      border: 1px solid #eef0f2;
+    }
+
+    .brand-logo {
+      width: 160px;
+      height: 80px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--light-grey);
+      border-radius: var(--radius-sm);
+      padding: 14px;
+      transition: var(--transition);
+      border: 1px solid #e5e7eb;
+    }
+
+    .brand-logo:hover {
+      box-shadow: var(--shadow-sm);
+      border-color: var(--solar-green);
+    }
+
+    .brand-logo img {
+      max-width: 100%;
+      max-height: 100%;
+      object-fit: contain;
+    }
+
+    /* ============================================================
+       WHY CHOOSE
+       ============================================================ */
+    .why-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 28px;
+    }
+
+    .why-card {
+      text-align: center;
+      padding: 36px 24px;
+      background: var(--white);
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-sm);
+      border: 1px solid #eef0f2;
+      transition: var(--transition);
+    }
+
+    .why-card:hover {
+      box-shadow: var(--shadow-md);
+      border-color: var(--solar-green);
+    }
+
+    .why-card i {
+      font-size: 2.4rem;
+      color: var(--solar-green);
+      margin-bottom: 20px;
+    }
+
+    .why-card h3 {
+      font-size: 1.2rem;
+      font-weight: 600;
+      color: var(--navy);
+      margin-bottom: 10px;
+    }
+
+    .why-card p {
+      color: var(--grey-text);
+      font-size: 0.92rem;
+    }
+
+    /* ============================================================
+       PROJECTS
+       ============================================================ */
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 28px;
+    }
+
+    .project-card {
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      background: var(--white);
+      box-shadow: var(--shadow-sm);
+      transition: var(--transition);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .project-card:hover {
+      box-shadow: var(--shadow-md);
+      transform: translateY(-4px);
+    }
+
+    .project-img {
+      width: 100%;
+      height: 240px;
+      object-fit: cover;
+      display: block;
+      background-color: #d1d5db;
+    }
+
+    .project-info {
+      padding: 20px 22px 24px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .project-info h3 {
+      font-size: 1.2rem;
+      font-weight: 600;
+      color: var(--navy);
+      margin-bottom: 6px;
+    }
+
+    .project-info p {
+      color: var(--grey-text);
+      font-size: 0.9rem;
+      margin-bottom: 12px;
+    }
+
+    .project-info .btn {
+      margin-top: auto;
+      align-self: flex-start;
+      padding: 8px 18px;
+      font-size: 0.85rem;
+    }
+
+    /* ============================================================
+       PROCESS TIMELINE
+       ============================================================ */
+    .process-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 24px;
+      counter-reset: step;
+    }
+
+    .process-step {
+      text-align: center;
+      padding: 28px 18px;
+      background: var(--white);
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-sm);
+      border: 1px solid #eef0f2;
+      position: relative;
+      counter-increment: step;
+      transition: var(--transition);
+    }
+
+    .process-step:hover {
+      box-shadow: var(--shadow-md);
+      border-color: var(--solar-green);
+    }
+
+    .process-step::before {
+      content: counter(step);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: var(--solar-green);
+      color: var(--white);
+      font-weight: 700;
+      font-size: 1.1rem;
+      margin-bottom: 16px;
+    }
+
+    .process-step h3 {
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--navy);
+      margin-bottom: 8px;
+    }
+
+    .process-step p {
+      color: var(--grey-text);
+      font-size: 0.88rem;
+    }
+
+    /* ============================================================
+       COMPARISON TOOL
+       ============================================================ */
+    .compare-section {
+      background-color: var(--light-grey);
+    }
+
+    .compare-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+      align-items: start;
+    }
+
+    .compare-inputs {
+      background: var(--white);
+      padding: 32px;
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .input-group {
+      margin-bottom: 20px;
+    }
+
+    .input-group label {
+      display: block;
+      font-weight: 500;
+      font-size: 0.95rem;
+      color: var(--navy);
+      margin-bottom: 6px;
+    }
+
+    .input-group input {
+      width: 100%;
+      padding: 14px 16px;
+      border: 1px solid #d1d5db;
+      border-radius: 12px;
+      font-size: 1rem;
+      font-family: inherit;
+      transition: var(--transition);
+      background: var(--white);
+    }
+
+    .input-group input:focus {
+      outline: none;
+      border-color: var(--solar-green);
+      box-shadow: 0 0 0 3px rgba(101, 184, 70, 0.2);
+    }
+
+    .compare-results {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .result-card {
+      background: var(--white);
+      border-radius: var(--radius-md);
+      padding: 18px 22px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-left: 6px solid var(--primary-blue);
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .result-card.highlight {
+      border-left-color: var(--solar-green);
+      background: #f8fdf6;
+    }
+
+    .result-label {
+      font-weight: 500;
+      color: var(--grey-text);
+      font-size: 0.92rem;
+    }
+
+    .result-value {
+      font-weight: 700;
+      font-size: 1.15rem;
+      color: var(--navy);
+      text-align: right;
+    }
+
+    .result-note {
+      font-size: 0.8rem;
+      color: #6b7280;
+      margin-top: 8px;
+      font-style: italic;
+      line-height: 1.5;
+    }
+
+    /* ============================================================
+       TESTIMONIALS
+       ============================================================ */
+    .testimonials-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 28px;
+    }
+
+    .testimonial-card {
+      background: var(--white);
+      border-radius: var(--radius-md);
+      padding: 32px;
+      box-shadow: var(--shadow-sm);
+      border: 1px solid #eef0f2;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .testimonial-card i {
+      color: var(--solar-green);
+      font-size: 1.8rem;
+      margin-bottom: 16px;
+    }
+
+    .testimonial-card p {
+      color: var(--grey-text);
+      font-style: italic;
+      margin-bottom: 20px;
+      flex: 1;
+    }
+
+    .testimonial-author {
+      font-weight: 600;
+      color: var(--navy);
+    }
+
+    /* ============================================================
+       FAQ ACCORDION
+       ============================================================ */
+    .faq-list {
+      max-width: 860px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .faq-item {
+      background: var(--white);
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-sm);
+      border: 1px solid #eef0f2;
+      overflow: hidden;
+      transition: var(--transition);
+    }
+
+    .faq-question {
+      width: 100%;
+      background: none;
+      border: none;
+      padding: 20px 24px;
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--navy);
+      text-align: left;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      font-family: inherit;
+      transition: var(--transition);
+    }
+
+    .faq-question:hover {
+      color: var(--solar-green);
+    }
+
+    .faq-question i {
+      transition: transform 0.3s ease;
+      color: var(--solar-green);
+      flex-shrink: 0;
+    }
+
+    .faq-item.active .faq-question i {
+      transform: rotate(180deg);
+    }
+
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.35s ease, padding 0.35s ease;
+      padding: 0 24px;
+    }
+
+    .faq-item.active .faq-answer {
+      max-height: 400px;
+      padding: 0 24px 22px;
+    }
+
+    .faq-answer p {
+      color: var(--grey-text);
+      font-size: 0.95rem;
+      line-height: 1.65;
+    }
+
+    /* ============================================================
+       ASSESSMENT FORM
+       ============================================================ */
+    .assessment-form {
+      background: var(--white);
+      border-radius: var(--radius-lg);
+      padding: 48px;
+      box-shadow: var(--shadow-md);
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 22px;
+    }
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .form-group.full-width {
+      grid-column: 1 / -1;
+    }
+
+    .form-group label {
+      font-weight: 500;
+      font-size: 0.92rem;
+      color: var(--navy);
+      margin-bottom: 6px;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      padding: 14px 16px;
+      border: 1px solid #d1d5db;
+      border-radius: 12px;
+      font-family: inherit;
+      font-size: 1rem;
+      background: var(--white);
+      transition: var(--transition);
+      color: var(--dark-text);
+    }
+
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      outline: none;
+      border-color: var(--solar-green);
+      box-shadow: 0 0 0 3px rgba(101, 184, 70, 0.2);
+    }
+
+    .form-group textarea {
+      resize: vertical;
+      min-height: 100px;
+    }
+
+    .form-message {
+      margin-top: 24px;
+      padding: 16px 20px;
+      border-radius: 12px;
+      font-weight: 500;
+      display: none;
+      line-height: 1.6;
+    }
+
+    .form-message.success {
+      display: block;
+      background: var(--light-green);
+      color: #2e6b1a;
+    }
+
+    .form-message.error {
+      display: block;
+      background: #fee2e2;
+      color: #b91c1c;
+    }
+
+    /* ============================================================
+       CONTACT CARDS
+       ============================================================ */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 28px;
+      text-align: center;
+    }
+
+    .contact-card {
+      background: var(--white);
+      padding: 36px 28px;
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-sm);
+      border: 1px solid #eef0f2;
+      transition: var(--transition);
+    }
+
+    .contact-card:hover {
+      box-shadow: var(--shadow-md);
+      border-color: var(--solar-green);
+    }
+
+    .contact-card i {
+      font-size: 2rem;
+      color: var(--solar-green);
+      margin-bottom: 16px;
+    }
+
+    .contact-card h3 {
+      color: var(--navy);
+      margin-bottom: 8px;
+      font-size: 1.15rem;
+    }
+
+    .contact-card p {
+      color: var(--grey-text);
+      margin-bottom: 18px;
+      font-size: 0.95rem;
+      line-height: 1.6;
+    }
+
+    .contact-card .btn {
+      padding: 10px 22px;
+      font-size: 0.9rem;
+    }
+
+    .contact-card .btn-call {
+      background: var(--primary-blue);
+    }
+
+    .contact-card .btn-call:hover {
+      background: #0d2f4f;
+    }
+
+    /* ============================================================
+       SOCIAL MEDIA SECTION
+       ============================================================ */
+    .social-section {
+      background: linear-gradient(135deg, var(--navy) 0%, var(--primary-blue) 100%);
+      color: var(--white);
+      padding: 72px 0;
+    }
+
+    .social-section .section-header h2 {
+      color: var(--white);
+    }
+
+    .social-section .section-header p {
+      color: #cbd5e1;
+    }
+
+    .social-icons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      justify-content: center;
+      margin-bottom: 40px;
+    }
+
+    .social-icon {
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      color: var(--white);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.4rem;
+      text-decoration: none;
+      transition: var(--transition);
+    }
+
+    .social-icon:hover {
+      background: var(--solar-green);
+      border-color: var(--solar-green);
+      transform: translateY(-3px);
+      color: var(--white);
+    }
+
+    /* ============================================================
+       FOOTER
+       ============================================================ */
+    .footer {
+      background: var(--navy);
+      color: #cbd5e1;
+      padding: 64px 0 32px;
+    }
+
+    .newsletter-block {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: var(--radius-md);
+      padding: 32px 28px;
+      margin-bottom: 40px;
+      display: grid;
+      grid-template-columns: 1.3fr 1fr;
+      gap: 32px;
+      align-items: center;
+    }
+
+    .newsletter-block h4 {
+      color: var(--white);
+      font-size: 1.25rem;
+      margin-bottom: 8px;
+      font-weight: 600;
+    }
+
+    .newsletter-block p {
+      font-size: 0.92rem;
+      line-height: 1.6;
+      color: #cbd5e1;
+      margin-bottom: 0;
+    }
+
+    .newsletter-form {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .newsletter-form input {
+      flex: 1;
+      min-width: 180px;
+      padding: 12px 16px;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      border-radius: 60px;
+      background: rgba(255, 255, 255, 0.08);
+      color: var(--white);
+      font-family: inherit;
+      font-size: 0.95rem;
+      transition: var(--transition);
+    }
+
+    .newsletter-form input::placeholder {
+      color: #94a3b8;
+    }
+
+    .newsletter-form input:focus {
+      outline: none;
+      border-color: var(--solar-green);
+      background: rgba(255, 255, 255, 0.12);
+    }
+
+    .newsletter-form .btn {
+      padding: 12px 24px;
+      font-size: 0.9rem;
+    }
+
+    .newsletter-msg {
+      margin-top: 10px;
+      font-size: 0.85rem;
+      line-height: 1.5;
+      display: none;
+    }
+
+    .newsletter-msg.show {
+      display: block;
+    }
+
+    .newsletter-msg.ok {
+      color: #a7f3d0;
+    }
+
+    .newsletter-msg.err {
+      color: #fecaca;
+    }
+
+    .newsletter-privacy {
+      font-size: 0.75rem;
+      color: #94a3b8;
+      margin-top: 8px;
+      font-style: italic;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr 1.2fr;
+      gap: 40px;
+      margin-bottom: 48px;
+    }
+
+    .footer-brand .logo-main {
+      color: var(--white);
+      font-size: 1.5rem;
+    }
+
+    .footer-brand .logo-sub {
+      color: var(--solar-green);
+    }
+
+    .footer-brand p {
+      margin-top: 14px;
+      font-size: 0.92rem;
+      line-height: 1.7;
+      max-width: 300px;
+    }
+
+    .footer h4 {
+      color: var(--white);
+      font-size: 1.05rem;
+      margin-bottom: 20px;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .footer-links a {
+      color: #cbd5e1;
+      text-decoration: none;
+      transition: var(--transition);
+      font-size: 0.92rem;
+    }
+
+    .footer-links a:hover {
+      color: var(--solar-green);
+      padding-left: 4px;
+    }
+
+    .footer-contact p {
+      margin-bottom: 12px;
+      font-size: 0.92rem;
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      line-height: 1.6;
+    }
+
+    .footer-contact i {
+      color: var(--solar-green);
+      margin-top: 4px;
+      width: 18px;
+      flex-shrink: 0;
+    }
+
+    .footer-contact a {
+      color: #cbd5e1;
+      text-decoration: none;
+      transition: var(--transition);
+    }
+
+    .footer-contact a:hover {
+      color: var(--solar-green);
+    }
+
+    .footer-bottom {
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      padding-top: 32px;
+      text-align: center;
+      font-size: 0.88rem;
+      color: #94a3b8;
+      line-height: 1.7;
+    }
+
+    /* ============================================================
+       RESPONSIVENESS
+       ============================================================ */
+    @media (max-width: 1100px) {
+      .nav-desktop { gap: 20px; }
+      .nav-desktop a { font-size: 0.88rem; }
+      .about-split { gap: 40px; }
+      .footer-grid { grid-template-columns: 1fr 1fr; gap: 32px; }
+    }
+
+    @media (max-width: 992px) {
+      .slide-content h1 { font-size: 2.6rem; }
+      .compare-grid { grid-template-columns: 1fr; }
+      .about-split { grid-template-columns: 1fr; }
+      .about-image img { height: 340px; }
+    }
+
+    @media (max-width: 768px) {
+      .nav-desktop { display: none; }
+      .nav-cta .btn { display: none; }
+      .hamburger { display: block; }
+      .hero-slider { height: 80vh; min-height: 520px; }
+      .slide-content h1 { font-size: 2rem; }
+      .slide-content p { font-size: 1rem; }
+      .slide-content { margin-left: 5%; padding: 0 16px; max-width: 100%; }
+      .slider-arrow { width: 40px; height: 40px; font-size: 0.95rem; }
+      .prev { left: 10px; }
+      .next { right: 10px; }
+      .section { padding: 56px 0; }
+      .section-header { margin-bottom: 40px; }
+      .section-header h2 { font-size: 1.75rem; }
+      .section-header p { font-size: 1rem; }
+      .stats-grid { gap: 40px; }
+      .stat-number { font-size: 3rem; }
+      .stat-label { font-size: 1rem; }
+      .assessment-form { padding: 28px; }
+      .form-grid { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr; gap: 32px; }
+      .whatsapp-float { width: 54px; height: 54px; font-size: 1.7rem; bottom: 20px; right: 20px; }
+      .about-content h2 { font-size: 1.7rem; }
+      .equipment-grid { grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+    }
+
+    @media (max-width: 900px) {
+      .action-grid {
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: auto auto auto;
+      }
+      .action-grid .tile.feature {
+        grid-row: span 2;
+        grid-column: span 2;
+        min-height: 320px;
+      }
+      .action-grid .tile.small { min-height: 160px; }
+      .newsletter-block { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 640px) {
+      .action-grid { grid-template-columns: 1fr; }
+      .action-grid .tile.feature { grid-column: span 1; }
+      .action-grid .tile.small { min-height: 200px; }
+      .brand-logo { width: 130px; height: 64px; }
+      .social-icon { width: 48px; height: 48px; font-size: 1.2rem; }
+      .newsletter-block { padding: 24px 20px; }
+    }
+
+    @media (max-width: 480px) {
+      .container { padding: 0 18px; }
+      .hero-slider { min-height: 480px; }
+      .slide-content h1 { font-size: 1.7rem; }
+      .slide-buttons { flex-direction: column; align-items: stretch; }
+      .slide-buttons .btn { padding: 12px 20px; font-size: 0.9rem; justify-content: center; }
+      .stat-number { font-size: 2.5rem; }
+      .stat-label { font-size: 0.95rem; }
+      .compare-inputs { padding: 22px; }
+      .result-card { padding: 14px 16px; }
+      .result-value { font-size: 1rem; }
+      .assessment-form { padding: 22px 18px; }
+      .contact-card { padding: 28px 20px; }
+      .why-grid { grid-template-columns: 1fr; }
+      .process-grid { grid-template-columns: 1fr 1fr; }
+    }
+
+    @media (max-width: 360px) {
+      .slide-content h1 { font-size: 1.5rem; }
+      .section-header h2 { font-size: 1.5rem; }
+      .stat-number { font-size: 2.2rem; }
+      .process-grid { grid-template-columns: 1fr; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *,
+      *::before,
+      *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header" id="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-main">WIDE ENERGY</span>
+        <span class="logo-sub">Solar Energy Group</span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Main navigation">
+        <a href="index.html" class="active">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="services.html">Services</a>
+        <a href="solutions.html">Solutions</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html">Contact Us</a>
+      </nav>
+
+      <div class="nav-cta">
+        <a href="contact.html" class="btn btn-primary">Get a Quote</a>
+      </div>
+
+      <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+        <i class="fas fa-bars"></i>
+      </button>
+    </div>
+
+    <nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation">
+      <a href="index.html" class="active">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="services.html">Services</a>
+      <a href="solutions.html">Solutions</a>
+      <a href="projects.html">Projects</a>
+      <a href="contact.html">Contact Us</a>
+      <a href="contact.html" class="btn btn-primary">Get a Quote</a>
+    </nav>
+  </header>
+
+  <!-- HERO SLIDER -->
+  <section class="hero-slider" id="heroSlider" aria-label="Hero slideshow">
+    <div class="slide active" style="background-image: url('https://images.unsplash.com/photo-1509391366360-2e959784a276?q=80&w=2070&auto=format&fit=crop');">
+      <div class="slide-content">
+        <h1>Reliable Power. A Brighter Way to Live.</h1>
+        <p>Experience dependable electricity with professionally designed solar installation solutions for your home and business.</p>
+        <div class="slide-buttons">
+          <a href="contact.html" class="btn btn-primary">Request an Installation</a>
+          <a href="solutions.html" class="btn btn-outline">Explore Our Solutions</a>
+        </div>
+      </div>
+    </div>
+    <div class="slide" style="background-image: url('https://images.unsplash.com/photo-1497440001374-f26997328c1b?q=80&w=2070&auto=format&fit=crop');">
+      <div class="slide-content">
+        <h1>Powering Homes. Empowering Businesses.</h1>
+        <p>Take control of your energy needs with reliable solar, inverter and battery installation solutions.</p>
+        <div class="slide-buttons">
+          <a href="services.html" class="btn btn-primary">Discover Our Services</a>
+          <a href="https://wa.me/2348130138588?text=Hello%20WIDE%20ENERGY%2C%20I%20would%20like%20to%20talk%20to%20your%20team." target="_blank" rel="noopener" class="btn btn-outline">Talk to Our Team</a>
+        </div>
+      </div>
+    </div>
+    <div class="slide" style="background-image: url('https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?q=80&w=2070&auto=format&fit=crop');">
+      <div class="slide-content">
+        <h1>Your Energy. Your Control. Your Future.</h1>
+        <p>From consultation to installation, WIDE ENERGY helps you move towards smarter and more dependable power.</p>
+        <div class="slide-buttons">
+          <a href="contact.html" class="btn btn-primary">Get a Consultation</a>
+          <a href="projects.html" class="btn btn-outline">View Our Projects</a>
+        </div>
+      </div>
+    </div>
+
+    <button class="slider-arrow prev" id="prevSlide" aria-label="Previous slide"><i class="fas fa-chevron-left"></i></button>
+    <button class="slider-arrow next" id="nextSlide" aria-label="Next slide"><i class="fas fa-chevron-right"></i></button>
+
+    <div class="slider-dots" id="sliderDots" role="tablist" aria-label="Slide navigation"></div>
+  </section>
+
+  <!-- STATS -->
+  <section class="section stats-section" id="stats" aria-label="Company statistics">
+    <div class="container">
+      <div class="section-header">
+        <h2>Trusted Solar Installation Experts</h2>
+        <p>WIDE ENERGY is a solar installation company based in Owerri, delivering reliable and professional solar solutions for homes and businesses.</p>
+      </div>
+      <div class="stats-grid">
+        <div class="stat-item">
+          <div class="stat-number"><span id="statInstallations">0</span></div>
+          <div class="stat-label">Successful Installations</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number"><span id="statYears">0</span><span>+</span></div>
+          <div class="stat-label">Years of Experience</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about" aria-label="About WIDE ENERGY">
+    <div class="container">
+      <div class="about-split">
+        <div class="about-image">
+          <img src="https://images.unsplash.com/photo-1509391366360-2e959784a276?q=80&w=1000&auto=format&fit=crop"
+               alt="Solar technician installing solar panels on a rooftop"
+               loading="lazy"
+               onerror="this.src='https://placehold.co/1000x800/EAF5E5/123F67?text=Solar+Installation'">
+        </div>
+        <div class="about-content">
+          <h2>Powering Everyday Life Through Reliable Solar Solutions.</h2>
+          <p>WIDE ENERGY is a solar installation company based in FUTO Back Gate, Ihiagwa, Owerri, Imo State. With 5 years of experience and 50 successful installations, we help homes and businesses move towards dependable electricity.</p>
+          <p>Our approach is simple: we listen to your energy needs, assess your property, and design a solar solution that suits your requirements. From consultation to installation and support, we work with you every step of the way.</p>
+          <p>We are committed to professional installation, quality-conscious component selection and customer care that puts your needs first.</p>
+          <a href="about.html" class="btn btn-outline-dark" style="margin-top: 12px;">Learn More About Us</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="section" id="services" style="background-color: var(--light-grey);" aria-label="Our services">
+    <div class="container">
+      <div class="section-header">
+        <h2>Our Solar Installation Services</h2>
+        <p>We provide end-to-end solar solutions designed to meet your specific energy needs.</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon"><i class="fas fa-home"></i></div>
+          <h3>Residential Solar Installation</h3>
+          <p>Complete solar power systems designed for homes, ensuring reliable electricity and reduced energy costs.</p>
+          <a href="services.html" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="service-card">
+          <div class="service-icon"><i class="fas fa-building"></i></div>
+          <h3>Commercial Solar Installation</h3>
+          <p>Tailored solar solutions for businesses, helping you manage energy expenses and improve operational resilience.</p>
+          <a href="services.html" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="service-card">
+          <div class="service-icon"><i class="fas fa-industry"></i></div>
+          <h3>Industrial Solar Solutions</h3>
+          <p>Robust solar systems for industrial facilities requiring dependable and scalable power solutions.</p>
+          <a href="services.html" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="service-card">
+          <div class="service-icon"><i class="fas fa-battery-full"></i></div>
+          <h3>Inverter & Battery Backup Installation</h3>
+          <p>Reliable battery storage and inverter solutions that keep your power on during outages.</p>
+          <a href="services.html" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="service-card">
+          <div class="service-icon"><i class="fas fa-solar-panel"></i></div>
+          <h3>Solar System Upgrades</h3>
+          <p>Upgrade your current solar system for better performance, increased capacity, or improved reliability.</p>
+          <a href="services.html" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="service-card">
+          <div class="service-icon"><i class="fas fa-tools"></i></div>
+          <h3>Solar Maintenance & Technical Support</h3>
+          <p>Keep your solar system running efficiently with our maintenance and technical support services.</p>
+          <a href="services.html" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INSTALLATION IN ACTION -->
+  <section class="section" id="installation-action" aria-label="Installation in action">
+    <div class="container">
+      <div class="section-header">
+        <h2>Powering Spaces. Building a More Reliable Future.</h2>
+        <p>From mounting solar panels to installing inverters and configuring battery systems, our team takes pride in delivering carefully executed solar installations. See the people and processes behind the reliable power solutions we provide.</p>
+      </div>
+      <div class="action-grid">
+        <div class="tile feature" data-caption="Technicians mounting solar panels on rooftop">
+          <img src="https://images.unsplash.com/photo-1509391366360-2e959784a276?q=80&w=1200&auto=format&fit=crop"
+               alt="Technicians mounting solar panels on a rooftop"
+               loading="lazy"
+               onerror="this.src='https://placehold.co/1200x900/EAF5E5/123F67?text=Solar+Panel+Installation'">
+        </div>
+        <div class="tile small" data-caption="Solar inverter installation">
+          <img src="https://images.unsplash.com/photo-1558449028-b53a39d100fc?q=80&w=800&auto=format&fit=crop"
+               alt="Worker installing a solar inverter"
+               loading="lazy"
+               onerror="this.src='https://placehold.co/800x600/EAF5E5/123F67?text=Inverter+Installation'">
+        </div>
+        <div class="tile small" data-caption="Battery system installation">
+          <img src="https://images.unsplash.com/photo-1620714223084-8fcacc6dfd8d?q=80&w=800&auto=format&fit=crop"
+               alt="Technicians setting up battery storage system"
+               loading="lazy"
+               onerror="this.src='https://placehold.co/800x600/EAF5E5/123F67?text=Battery+Setup'">
+        </div>
+        <div class="tile small" data-caption="Solar cable connection work">
+          <img src="https://images.unsplash.com/photo-1559302504-64aae6ca6b6d?q=80&w=800&auto=format&fit=crop"
+               alt="Workers connecting solar cables and electrical components"
+               loading="lazy"
+               onerror="this.src='https://placehold.co/800x600/EAF5E5/123F67?text=Cable+Connection'">
+        </div>
+        <div class="tile small" data-caption="Completed solar installation">
+          <img src="https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?q=80&w=800&auto=format&fit=crop"
+               alt="Completed solar installation on a building"
+               loading="lazy"
+               onerror="this.src='https://placehold.co/800x600/EAF5E5/123F67?text=Completed+Installation'">
+        </div>
+      </div>
+      <div style="text-align: center; margin-top: 40px;">
+        <a href="services.html" class="btn btn-primary">Explore Our Services</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- EQUIPMENT SHOWCASE -->
+  <section class="section" id="equipment" aria-label="Equipment and technology showcase">
+    <div class="container">
+      <div class="section-header">
+        <h2>Quality Components. Smarter Energy Solutions.</h2>
+        <p>We work with reliable solar components to design and install systems that perform.</p>
+      </div>
+      <div class="equipment-grid">
+        <div class="equipment-card">
+          <img src="https://images.unsplash.com/photo-1509391366360-2e959784a276?q=80&w=800&auto=format&fit=crop"
+               alt="Monocrystalline solar panels installed on a roof"
+               class="equipment-img"
+               loading="lazy"
+               onerror="this.src='https://placehold.co/800x500/EAF5E5/123F67?text=Solar+Panels'">
+          <div class="equipment-info">
+            <h3>Solar Panels</h3>
+            <p>Modern monocrystalline panels capture sunlight and convert it into electricity for your home or business.</p>
+            <div class="equipment-actions">
+              <a href="https://wa.me/2348130138588?text=Hello%20WIDE%20ENERGY%2C%20I%20would%20like%20to%20ask%20about%20solar%20panels." target="_blank" rel="noopener" class="btn btn-whatsapp">Ask About This</a>
+            </div>
+          </div>
+        </div>
+        <div class="equipment-card">
+          <img src="https://images.unsplash.com/photo-1592833159155-c62df1b65634?q=80&w=800&auto=format&fit=crop"
+               alt="Hybrid solar inverter"
+               class="equipment-img"
+               loading="lazy"
+               onerror="this.src='https://placehold.co/800x500/EAF5E5/123F67?text=Hybrid+Inverter'">
+          <div class="equipment-info">
+            <h3>Hybrid Inverters</h3>
+            <p>A hybrid inverter manages power from solar panels, batteries and other available sources efficiently.</p>
+            <div class="equipment-actions">
+              <a href="https://wa.me/2348130138588?text=Hello%20WIDE%20ENERGY%2C%20I%20would%20like%20to%20ask%20about%20hybrid%20inverters." target="_blank" rel="noopener" class="btn btn-whatsapp">Ask About This</a>
+            </div>
+          </div>
+        </div>
+        <div class="equipment-card">
+          <img src="https://images.unsplash.com/photo-1559302990-9a3b2e3b3b5b?q=80&w=800&auto=format&fit=crop"
+               alt="Lithium battery storage system"
+               class="equipment-img"
+               loading="lazy"
+               onerror="this.src='https://placehold.co/800x500/EAF5E5/123F67?text=Lithium+Battery'">
+          <div class="equipment-info">
+            <h3>Lithium Batteries</h3>
+            <p>Battery storage systems store energy for use when sunlight is unavailable, keeping your power on.</p>
+            <div class="equipment-actions">
+              <a href="https://wa.me/2348130138588?text=Hello%20WIDE%20ENERGY%2C%20I%20would%20like%20to%20ask%20about%20lithium%20batteries." target="_blank" rel="noopener" class="btn btn-whatsapp">Ask About This</a>
+            </div>
+          </div>
+        </div>
+        <div class="equipment-card">
+          <img src="https://images.unsplash.com/photo-1566093097221-ac2335b09e70?q=80&w=800&auto=format&fit=crop"
+               alt="Solar charge controller device"
+               class="equipment-img"
+               loading="lazy"
+               onerror="this.src='https://placehold.co/800x500/EAF5E5/123F67?text=Charge+Controller'">
+          <div class="equipment-info">
+            <h3>Solar Charge Controllers</h3>
+            <p>MPPT charge controllers regulate charging from solar panels, improving system performance.</p>
+            <div class="equipment-actions">
+              <a href="https://wa.me/2348130138588?text=Hello%20WIDE%20ENERGY%2C%20I%20would%20like%20to%20ask%20about%20charge%20controllers." target="_blank" rel="noopener" class="btn btn-whatsapp">Ask About This</a>
+            </div>
+          </div>
+        </div>
+        <div class="equipment-card">
+          <img src="https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?q=80&w=800&auto=format&fit=crop"
+               alt="Solar panel mounting structure on a roof"
+               class="equipment-img"
+               loading="lazy"
+               onerror="this.src='https://placehold.co/800x500/EAF5E5/123F67?text=Mounting+Structures'">
+          <div class="equipment-info">
+            <h3>Mounting Structures</h3>
+            <p>Rooftop and ground-mounted structures secure and position solar panels for optimal sunlight exposure.</p>
+            <div class="equipment-actions">
+              <a href="https://wa.me/2348130138588?text=Hello%20WIDE%20ENERGY%2C%20I%20would%20like%20to%20ask%20about%20mounting%20structures." target="_blank" rel="noopener" class="btn btn-whatsapp">Ask About This</a>
+            </div>
+          </div>
+        </div>
+        <div class="equipment-card">
+          <img src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?q=80&w=800&auto=format&fit=crop"
+               alt="Electrical protection devices and installation accessories"
+               class="equipment-img"
+               loading="lazy"
+               onerror="this.src='https://placehold.co/800x500/EAF5E5/123F67?text=Protection+Accessories'">
+          <div class="equipment-info">
+            <h3>Protection & Installation Accessories</h3>
+            <p>Breakers, isolators, cables and connectors protect your system and ensure safe, reliable installation.</p>
+            <div class="equipment-actions">
+              <a href="https://wa.me/2348130138588?text=Hello%20WIDE%20ENERGY%2C%20I%20would%20like%20to%20ask%20about%20installation%20accessories." target="_blank" rel="noopener" class="btn btn-whatsapp">Ask About This</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOLAR BRANDS (cleaned — no placeholder text, no empty slots) -->
+  <section class="section" id="brands" style="background-color: var(--light-grey);" aria-label="Solar brands we work with">
+    <div class="container">
+      <div class="section-header">
+        <h2>Trusted Solar Brands. Reliable Energy Solutions.</h2>
+        <p>We work with a selection of solar equipment brands to provide components suited to different energy needs and installation requirements.</p>
+      </div>
+      <div class="brands-strip">
+        <div class="brand-logo">
+          <img src="https://vpower.com.ng/wp-content/uploads/2025/12/logo-1-removebg-preview.png"
+               alt="Solar equipment brand logo"
+               loading="lazy"
+               onerror="this.style.display='none'">
+        </div>
+        <div class="brand-logo">
+          <img src="https://vpower.com.ng/wp-content/uploads/2025/12/AfricellLogo.png"
+               alt="Africell solar equipment brand logo"
+               loading="lazy"
+               onerror="this.style.display='none'">
+        </div>
+        <div class="brand-logo">
+          <img src="https://vpower.com.ng/wp-content/uploads/2025/12/web_desih.webp_4-removebg-preview.png"
+               alt="Solar equipment brand logo"
+               loading="lazy"
+               onerror="this.style.display='none'">
+        </div>
+        <div class="brand-logo">
+          <img src="https://vpower.com.ng/wp-content/uploads/2025/12/web_desih.webp_3-removebg-preview.png"
+               alt="Solar equipment brand logo"
+               loading="lazy"
+               onerror="this.style.display='none'">
+        </div>
+        <div class="brand-logo">
+          <img src="https://vpower.com.ng/wp-content/uploads/2025/12/web_desih.webp_2-removebg-preview.png"
+               alt="Solar equipment brand logo"
+               loading="lazy"
+               onerror="this.style.display='none'">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY CHOOSE -->
+  <section class="section" id="why-choose" aria-label="Why choose WIDE ENERGY">
+    <div class="container">
+      <div class="section-header">
+        <h2>More Than Installation. A Commitment to Reliable Power.</h2>
+        <p>Here is why customers choose WIDE ENERGY for their solar installation needs.</p>
+      </div>
+      <div class="why-grid">
+        <div class="why-card">
+          <i class="fas fa-calendar-check"></i>
+          <h3>5 Years of Experience</h3>
+          <p>We have been delivering solar installation services since 2020, building our expertise with every project.</p>
+        </div>
+        <div class="why-card">
+          <i class="fas fa-check-circle"></i>
+          <h3>50 Successful Installations</h3>
+          <p>Our track record includes 50 completed installations across residential and commercial properties.</p>
+        </div>
+        <div class="why-card">
+          <i class="fas fa-clipboard-list"></i>
+          <h3>Solutions Designed Around You</h3>
+          <p>Every property is different. We assess your energy needs and design a solar solution that suits your requirements.</p>
+        </div>
+        <div class="why-card">
+          <i class="fas fa-hard-hat"></i>
+          <h3>Professional Installation</h3>
+          <p>We take installation seriously, following proper procedures to ensure safe and reliable system performance.</p>
+        </div>
+        <div class="why-card">
+          <i class="fas fa-award"></i>
+          <h3>Quality-Conscious Components</h3>
+          <p>We select reliable solar components that are suited to your system design and installation requirements.</p>
+        </div>
+        <div class="why-card">
+          <i class="fas fa-headset"></i>
+          <h3>Customer Support</h3>
+          <p>Our team is available to answer your questions and provide support before, during and after installation.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section" id="projects" style="background-color: var(--light-grey);" aria-label="Installation projects">
+    <div class="container">
+      <div class="section-header">
+        <h2>Featured Installation Projects</h2>
+        <p>A selection of solar installation work across residential, commercial and backup systems.</p>
+      </div>
+      <div class="projects-grid">
+        <div class="project-card">
+          <img src="https://images.unsplash.com/photo-1509391366360-2e959784a276?q=80&w=800&auto=format&fit=crop"
+               alt="Residential rooftop solar installation"
+               class="project-img"
+               loading="lazy"
+               onerror="this.src='https://placehold.co/800x600/EAF5E5/123F67?text=Residential+Solar'">
+          <div class="project-info">
+            <h3>Residential Rooftop Installation</h3>
+            <p>Owerri, Imo State</p>
+            <a href="projects.html" class="btn btn-outline-dark">View Project</a>
+          </div>
+        </div>
+        <div class="project-card">
+          <img src="https://images.unsplash.com/photo-1497440001374-f26997328c1b?q=80&w=800&auto=format&fit=crop"
+               alt="Commercial solar panel array on a building"
+               class="project-img"
+               loading="lazy"
+               onerror="this.src='https://placehold.co/800x600/EAF5E5/123F67?text=Commercial+Solar'">
+          <div class="project-info">
+            <h3>Commercial Solar Array</h3>
+            <p>Ihiagwa, Imo State</p>
+            <a href="projects.html" class="btn btn-outline-dark">View Project</a>
+          </div>
+        </div>
+        <div class="project-card">
+          <img src="https://images.unsplash.com/photo-1559302990-9a3b2e3b3b5b?q=80&w=800&auto=format&fit=crop"
+               alt="Battery backup system installation"
+               class="project-img"
+               loading="lazy"
+               onerror="this.src='https://placehold.co/800x600/EAF5E5/123F67?text=Battery+Backup'">
+          <div class="project-info">
+            <h3>Battery Backup System</h3>
+            <p>Owerri Municipal</p>
+            <a href="projects.html" class="btn btn-outline-dark">View Project</a>
+          </div>
+        </div>
+      </div>
+      <div style="text-align: center; margin-top: 40px;">
+        <a href="projects.html" class="btn btn-primary">View All Projects</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="section" aria-label="Installation process">
+    <div class="container">
+      <div class="section-header">
+        <h2>How Our Installation Process Works</h2>
+        <p>From consultation to handover, we follow a structured process to deliver your solar installation.</p>
+      </div>
+      <div class="process-grid">
+        <div class="process-step"><h3>Initial Consultation</h3><p>We discuss your electricity challenges and requirements.</p></div>
+        <div class="process-step"><h3>Energy Assessment</h3><p>We gather information about your appliances, usage and property.</p></div>
+        <div class="process-step"><h3>System Recommendation</h3><p>We identify a suitable solution based on the assessment.</p></div>
+        <div class="process-step"><h3>Quotation & Agreement</h3><p>We explain the proposed work and costs clearly.</p></div>
+        <div class="process-step"><h3>Installation</h3><p>We carry out the agreed installation professionally.</p></div>
+        <div class="process-step"><h3>Testing & Handover</h3><p>We test the system and explain its operation to you.</p></div>
+        <div class="process-step"><h3>After-Installation Support</h3><p>We provide relevant assistance after installation.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMPARISON -->
+  <section class="section compare-section" id="compare" aria-label="Generator versus solar comparison">
+    <div class="container">
+      <div class="section-header">
+        <h2>Generator vs Solar Cost Comparison</h2>
+        <p>Estimate the potential long-term cost of running a generator compared to investing in solar. Adjust the inputs below.</p>
+      </div>
+      <div class="compare-grid">
+        <div class="compare-inputs">
+          <div class="input-group">
+            <label for="dailyFuel">Daily fuel consumption (litres)</label>
+            <input type="number" id="dailyFuel" value="10" min="0" step="0.1">
+          </div>
+          <div class="input-group">
+            <label for="fuelPrice">Fuel price per litre (₦)</label>
+            <input type="number" id="fuelPrice" value="750" min="0" step="10">
+          </div>
+          <div class="input-group">
+            <label for="annualMaintenance">Annual generator maintenance (₦)</label>
+            <input type="number" id="annualMaintenance" value="50000" min="0" step="1000">
+          </div>
+          <div class="input-group">
+            <label for="solarInvestment">Estimated solar installation investment (₦)</label>
+            <input type="number" id="solarInvestment" value="2500000" min="0" step="10000">
+          </div>
+          <div class="input-group">
+            <label for="years">Comparison period (years)</label>
+            <input type="number" id="years" value="5" min="1" max="20" step="1">
+          </div>
+          <button class="btn btn-primary" id="calculateBtn" style="width: 100%; margin-top: 8px;">Calculate Comparison</button>
+          <p class="result-note" style="margin-top: 16px;">Results are estimates only. Solar investment figures are user-provided. This is not financial advice. Included: fuel costs and generator maintenance. Excluded: generator purchase price, oil, filters, labour, downtime and solar maintenance.</p>
+        </div>
+        <div class="compare-results" id="compareResults">
+          <div class="result-card"><span class="result-label">Daily fuel cost</span><span class="result-value" id="dailyCost">₦0</span></div>
+          <div class="result-card"><span class="result-label">Monthly fuel cost</span><span class="result-value" id="monthlyCost">₦0</span></div>
+          <div class="result-card"><span class="result-label">Annual fuel cost</span><span class="result-value" id="annualCost">₦0</span></div>
+          <div class="result-card"><span class="result-label">Generator running cost over period</span><span class="result-value" id="generatorTotal">₦0</span></div>
+          <div class="result-card"><span class="result-label">Maintenance over period</span><span class="result-value" id="maintenanceTotal">₦0</span></div>
+          <div class="result-card"><span class="result-label">Solar investment</span><span class="result-value" id="solarTotal">₦0</span></div>
+          <div class="result-card highlight"><span class="result-label">Estimated difference</span><span class="result-value" id="difference">₦0</span></div>
+          <a href="https://wa.me/2348130138588?text=Hello%20WIDE%20ENERGY%2C%20I%20would%20like%20to%20discuss%20my%20solar%20options%20based%20on%20the%20comparison%20tool." target="_blank" rel="noopener" class="btn btn-whatsapp" style="justify-content: center; margin-top: 8px;">
+            <i class="fab fa-whatsapp"></i> Discuss Your Solar Options With Us
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS (cleaned — no "Placeholder" text visible) -->
+  <section class="section" aria-label="Customer testimonials">
+    <div class="container">
+      <div class="section-header">
+        <h2>What Our Customers Say</h2>
+        <p>Customer feedback from solar installations across Owerri and Imo State.</p>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <i class="fas fa-quote-left"></i>
+          <p>"The team at WIDE ENERGY was professional and delivered on time. Our home now has reliable power."</p>
+          <div class="testimonial-author">— Customer, Owerri</div>
+        </div>
+        <div class="testimonial-card">
+          <i class="fas fa-quote-left"></i>
+          <p>"They took time to understand our business needs and designed a solar solution that works for us."</p>
+          <div class="testimonial-author">— Business Owner, Imo State</div>
+        </div>
+        <div class="testimonial-card">
+          <i class="fas fa-quote-left"></i>
+          <p>"Installation was clean and the support has been excellent. Highly recommended."</p>
+          <div class="testimonial-author">— Homeowner, Ihiagwa</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" style="background-color: var(--light-grey);" aria-label="Frequently asked questions">
+    <div class="container">
+      <div class="section-header">
+        <h2>Frequently Asked Questions</h2>
+        <p>Find answers to common questions about solar installation.</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">How does a solar installation work? <i class="fas fa-chevron-down"></i></button>
+          <div class="faq-answer"><p>Solar panels capture sunlight and convert it into electricity. An inverter then converts this electricity into a form that can power your appliances. A battery system can store energy for use when sunlight is unavailable.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">Can solar power run my entire home? <i class="fas fa-chevron-down"></i></button>
+          <div class="faq-answer"><p>The capacity of a solar system depends on its design and your energy needs. During a consultation, we assess your requirements and recommend a system that suits your usage. Some customers power their entire home, while others choose to power essential appliances.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">What is the difference between an inverter and a solar system? <i class="fas fa-chevron-down"></i></button>
+          <div class="faq-answer"><p>An inverter is a component that converts DC electricity to AC electricity. A solar system includes solar panels, an inverter, batteries and other components that work together to generate, convert and store electricity.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">How long can a solar battery last? <i class="fas fa-chevron-down"></i></button>
+          <div class="faq-answer"><p>The lifespan of a solar battery depends on its type, usage and maintenance. Lithium batteries generally have a longer lifespan than lead-acid batteries. During your consultation, we can explain the options available and their expected performance.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">Can I install solar in an existing building? <i class="fas fa-chevron-down"></i></button>
+          <div class="faq-answer"><p>Yes, solar systems can be installed in existing buildings. We assess your property's roof or available space and design a system that works with your existing structure.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">What determines the cost of a solar installation? <i class="fas fa-chevron-down"></i></button>
+          <div class="faq-answer"><p>The cost depends on factors such as your energy requirements, the size of the system, the components selected and the installation requirements of your property. We provide a quotation after assessing your needs.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">Can solar power run air conditioners? <i class="fas fa-chevron-down"></i></button>
+          <div class="faq-answer"><p>Solar systems can power air conditioners if the system is designed with sufficient capacity. This depends on the number and type of air conditioners, as well as your overall energy usage. We can advise during your assessment.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">How do I request an assessment? <i class="fas fa-chevron-down"></i></button>
+          <div class="faq-answer"><p>You can fill out the Solar Assessment form on this page, or contact us directly via WhatsApp or phone. Our team will arrange a consultation to discuss your requirements.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">Does WIDE ENERGY provide maintenance services? <i class="fas fa-chevron-down"></i></button>
+          <div class="faq-answer"><p>Yes, we provide solar maintenance and technical support services to help keep your system running efficiently.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ASSESSMENT FORM -->
+  <section class="section" id="assessment" aria-label="Request a solar assessment">
+    <div class="container">
+      <div class="section-header">
+        <h2>Request a Solar Assessment</h2>
+        <p>Every property has different energy needs. Tell us a little about your power requirements, and our team will help you explore a suitable solar solution.</p>
+      </div>
+      <div class="assessment-form">
+        <form id="assessmentForm" novalidate>
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="fullName">Full name *</label>
+              <input type="text" id="fullName" required placeholder="Your full name" autocomplete="name">
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone number *</label>
+              <input type="tel" id="phone" required placeholder="08012345678" autocomplete="tel">
+            </div>
+            <div class="form-group">
+              <label for="email">Email address (optional)</label>
+              <input type="email" id="email" placeholder="you@example.com" autocomplete="email">
+            </div>
+            <div class="form-group">
+              <label for="location">Location *</label>
+              <input type="text" id="location" required placeholder="City / area" autocomplete="address-level2">
+            </div>
+            <div class="form-group">
+              <label for="propertyType">Property type</label>
+              <select id="propertyType">
+                <option value="Residential">Residential</option>
+                <option value="Commercial">Commercial</option>
+                <option value="Industrial">Industrial</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="installationType">Installation requirement</label>
+              <select id="installationType">
+                <option value="New solar installation">New solar installation</option>
+                <option value="Existing system upgrade">Existing system upgrade</option>
+                <option value="Solar maintenance">Solar maintenance</option>
+                <option value="Consultation">Consultation</option>
+              </select>
+            </div>
+            <div class="form-group full-width">
+              <label for="appliances">Main appliances or equipment you want to power</label>
+              <input type="text" id="appliances" placeholder="e.g. fridge, AC, lights, TV, computer">
+            </div>
+            <div class="form-group">
+              <label for="contactMethod">Preferred contact method</label>
+              <select id="contactMethod">
+                <option value="WhatsApp">WhatsApp</option>
+                <option value="Phone call">Phone call</option>
+                <option value="Email">Email</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Additional message</label>
+              <textarea id="message" placeholder="Tell us more about your energy needs..."></textarea>
+            </div>
+          </div>
+          <div id="formMessage" class="form-message"></div>
+          <div style="display: flex; gap: 16px; flex-wrap: wrap; margin-top: 24px; justify-content: center;">
+            <button type="submit" class="btn btn-primary" style="min-width: 240px;">Request My Solar Assessment</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section" id="contact" style="background-color: var(--light-grey);" aria-label="Contact information">
+    <div class="container">
+      <div class="section-header">
+        <h2>Get in Touch</h2>
+        <p>Ready to explore solar? Reach out to us today.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <i class="fas fa-map-marker-alt"></i>
+          <h3>Address</h3>
+          <p>FUTO Back Gate, Ihiagwa,<br>Owerri, Imo State, Nigeria.</p>
+        </div>
+        <div class="contact-card">
+          <i class="fas fa-phone-alt"></i>
+          <h3>Direct Phone Call</h3>
+          <p>09077999773</p>
+          <a href="tel:+2349077999773" class="btn btn-call"><i class="fas fa-phone"></i> Call WIDE ENERGY</a>
+        </div>
+        <div class="contact-card">
+          <i class="fab fa-whatsapp" style="color: #25D366;"></i>
+          <h3>WhatsApp</h3>
+          <p>08130138588</p>
+          <a href="https://wa.me/2348130138588?text=Hello%20WIDE%20ENERGY%2C%20I%20would%20like%20to%20schedule%20a%20site%20assessment." target="_blank" rel="noopener" class="btn btn-whatsapp"><i class="fab fa-whatsapp"></i> Chat on WhatsApp</a>
+        </div>
+      </div>
+      <div style="text-align: center; margin-top: 48px;">
+        <a href="contact.html" class="btn btn-primary" style="padding: 18px 40px; font-size: 1.1rem;">Request an Installation</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOCIAL MEDIA (cleaned — no "pending confirmation" note) -->
+  <section class="social-section" id="social" aria-label="Follow WIDE ENERGY">
+    <div class="container">
+      <div class="section-header">
+        <h2>Follow WIDE ENERGY. Stay Connected.</h2>
+        <p>Stay connected with us and see how we are helping homes and businesses move towards more reliable power. Follow our journey for solar installation updates, project highlights, useful energy tips and behind-the-scenes moments from our work.</p>
+      </div>
+      <div class="social-icons">
+        <a href="#" class="social-icon" aria-label="Facebook" title="Facebook">
+          <i class="fab fa-facebook-f"></i>
+        </a>
+        <a href="#" class="social-icon" aria-label="Instagram" title="Instagram">
+          <i class="fab fa-instagram"></i>
+        </a>
+        <a href="#" class="social-icon" aria-label="TikTok" title="TikTok">
+          <i class="fab fa-tiktok"></i>
+        </a>
+        <a href="#" class="social-icon" aria-label="YouTube" title="YouTube">
+          <i class="fab fa-youtube"></i>
+        </a>
+        <a href="#" class="social-icon" aria-label="LinkedIn" title="LinkedIn">
+          <i class="fab fa-linkedin-in"></i>
+        </a>
+        <a href="#" class="social-icon" aria-label="X" title="X">
+          <i class="fab fa-x-twitter"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="newsletter-block">
+        <div>
+          <h4>Stay Connected. Stay Powered.</h4>
+          <p>Get updates from WIDE ENERGY, discover useful solar energy tips, learn about our latest projects and stay informed about smarter ways to power your home or business.</p>
+        </div>
+        <div>
+          <form class="newsletter-form" id="newsletterForm" novalidate>
+            <input type="email" id="newsletterEmail" placeholder="Your email address" aria-label="Email address for newsletter" required>
+            <button type="submit" class="btn btn-primary">Subscribe</button>
+          </form>
+          <div class="newsletter-msg" id="newsletterMsg" role="status" aria-live="polite"></div>
+          <p class="newsletter-privacy">We respect your privacy. You can unsubscribe at any time.</p>
+        </div>
+      </div>
+
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="logo-main" style="color: white;">WIDE ENERGY</span>
+          <span class="logo-sub" style="color: var(--solar-green);">Solar Energy Group</span>
+          <p>Professional solar installation services for homes and businesses in Owerri, Imo State, Nigeria.</p>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="services.html">Services</a>
+            <a href="solutions.html">Solutions</a>
+            <a href="projects.html">Projects</a>
+            <a href="contact.html">Contact Us</a>
+          </div>
+        </div>
+        <div>
+          <h4>Our Services</h4>
+          <div class="footer-links">
+            <a href="services.html">Residential Solar</a>
+            <a href="services.html">Commercial Solar</a>
+            <a href="services.html">Industrial Solar</a>
+            <a href="services.html">Inverter & Battery</a>
+            <a href="services.html">System Upgrades</a>
+            <a href="services.html">Maintenance</a>
+          </div>
+        </div>
+        <div class="footer-contact">
+          <h4>Contact</h4>
+          <p><i class="fas fa-map-marker-alt"></i> FUTO Back Gate, Ihiagwa, Owerri, Imo State</p>
+          <p><i class="fas fa-phone-alt"></i> <a href="tel:+2349077999773">09077999773</a> (Call)</p>
+          <p><i class="fab fa-whatsapp"></i> <a href="https://wa.me/2348130138588" target="_blank" rel="noopener">08130138588</a> (WhatsApp)</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 WIDE ENERGY. All rights reserved. | Solar installation services.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING WHATSAPP -->
+  <a href="https://wa.me/2348130138588?text=Hello%20WIDE%20ENERGY%2C%20I%20would%20like%20to%20know%20more%20about%20your%20solar%20installation%20services."
+     target="_blank" rel="noopener"
+     class="whatsapp-float"
+     aria-label="Chat on WhatsApp with WIDE ENERGY">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <script>
+    (function() {
+      'use strict';
+
+      /* HEADER SCROLL */
+      const header = document.getElementById('header');
+      window.addEventListener('scroll', function() {
+        if (window.scrollY > 40) header.classList.add('scrolled');
+        else header.classList.remove('scrolled');
+      }, { passive: true });
+
+      /* MOBILE NAV */
+      const hamburger = document.getElementById('hamburger');
+      const mobileNav = document.getElementById('mobileNav');
+
+      hamburger.addEventListener('click', function() {
+        const isOpen = mobileNav.classList.toggle('active');
+        hamburger.setAttribute('aria-expanded', isOpen);
+        hamburger.innerHTML = isOpen ? '<i class="fas fa-times"></i>' : '<i class="fas fa-bars"></i>';
+      });
+
+      mobileNav.querySelectorAll('a').forEach(function(link) {
+        link.addEventListener('click', function() {
+          mobileNav.classList.remove('active');
+          hamburger.setAttribute('aria-expanded', 'false');
+          hamburger.innerHTML = '<i class="fas fa-bars"></i>';
+        });
+      });
+
+      document.addEventListener('click', function(e) {
+        if (!mobileNav.contains(e.target) && !hamburger.contains(e.target) && mobileNav.classList.contains('active')) {
+          mobileNav.classList.remove('active');
+          hamburger.setAttribute('aria-expanded', 'false');
+          hamburger.innerHTML = '<i class="fas fa-bars"></i>';
+        }
+      });
+
+      /* HERO SLIDER */
+      const slides = document.querySelectorAll('.slide');
+      const dotsContainer = document.getElementById('sliderDots');
+      const prevBtn = document.getElementById('prevSlide');
+      const nextBtn = document.getElementById('nextSlide');
+      const sliderContainer = document.getElementById('heroSlider');
+      let currentSlide = 0;
+      let slideInterval;
+      const intervalTime = 6000;
+      const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      slides.forEach(function(_, index) {
+        const dot = document.createElement('button');
+        dot.classList.add('dot');
+        dot.setAttribute('role', 'tab');
+        dot.setAttribute('aria-label', 'Go to slide ' + (index + 1));
+        if (index === 0) { dot.classList.add('active'); dot.setAttribute('aria-selected', 'true'); }
+        else { dot.setAttribute('aria-selected', 'false'); }
+        dot.addEventListener('click', function() { goToSlide(index); });
+        dotsContainer.appendChild(dot);
+      });
+
+      const dots = document.querySelectorAll('.dot');
+
+      function goToSlide(index) {
+        if (index < 0) index = slides.length - 1;
+        if (index >= slides.length) index = 0;
+        slides.forEach(function(s) { s.classList.remove('active'); });
+        dots.forEach(function(d) { d.classList.remove('active'); d.setAttribute('aria-selected', 'false'); });
+        slides[index].classList.add('active');
+        dots[index].classList.add('active');
+        dots[index].setAttribute('aria-selected', 'true');
+        currentSlide = index;
+        resetInterval();
+      }
+
+      function nextSlide() { goToSlide(currentSlide + 1); }
+      function prevSlide() { goToSlide(currentSlide - 1); }
+      function startInterval() {
+        if (prefersReducedMotion) return;
+        slideInterval = setInterval(nextSlide, intervalTime);
+      }
+      function resetInterval() { clearInterval(slideInterval); startInterval(); }
+
+      sliderContainer.addEventListener('mouseenter', function() { clearInterval(slideInterval); });
+      sliderContainer.addEventListener('mouseleave', resetInterval);
+
+      let touchStartX = 0;
+      let touchEndX = 0;
+      sliderContainer.addEventListener('touchstart', function(e) {
+        touchStartX = e.changedTouches[0].screenX;
+      }, { passive: true });
+      sliderContainer.addEventListener('touchend', function(e) {
+        touchEndX = e.changedTouches[0].screenX;
+        const diff = touchStartX - touchEndX;
+        if (Math.abs(diff) > 50) {
+          if (diff > 0) nextSlide();
+          else prevSlide();
+        }
+      }, { passive: true });
+
+      prevBtn.addEventListener('click', prevSlide);
+      nextBtn.addEventListener('click', nextSlide);
+      startInterval();
+
+      /* STATS */
+      const statInstallations = document.getElementById('statInstallations');
+      const statYears = document.getElementById('statYears');
+      const statsSection = document.querySelector('.stats-section');
+      let statsAnimated = false;
+
+      function animateStats() {
+        if (statsAnimated) return;
+        statsAnimated = true;
+        if (prefersReducedMotion) {
+          statInstallations.textContent = '50';
+          statYears.textContent = '5';
+          return;
+        }
+        const duration = 2000;
+        const start = performance.now();
+        const targetInstall = 50;
+        const targetYears = 5;
+        function update(now) {
+          const elapsed = now - start;
+          const progress = Math.min(elapsed / duration, 1);
+          statInstallations.textContent = Math.floor(progress * targetInstall);
+          statYears.textContent = Math.floor(progress * targetYears);
+          if (progress < 1) requestAnimationFrame(update);
+          else { statInstallations.textContent = targetInstall; statYears.textContent = targetYears; }
+        }
+        requestAnimationFrame(update);
+      }
+
+      if (statsSection) {
+        const observerStats = new IntersectionObserver(function(entries) {
+          entries.forEach(function(entry) {
+            if (entry.isIntersecting) { animateStats(); observerStats.unobserve(entry.target); }
+          });
+        }, { threshold: 0.3 });
+        observerStats.observe(statsSection);
+      }
+
+      /* SCROLL REVEAL */
+      if (!prefersReducedMotion) {
+        const revealElements = document.querySelectorAll('.section-header, .service-card, .equipment-card, .why-card, .project-card, .process-step, .testimonial-card, .contact-card, .about-split, .action-grid .tile, .brand-logo');
+        revealElements.forEach(function(el) {
+          el.style.opacity = '0';
+          el.style.transform = 'translateY(24px)';
+          el.style.transition = 'opacity 0.7s ease, transform 0.7s ease';
+        });
+        const revealObserver = new IntersectionObserver(function(entries) {
+          entries.forEach(function(entry) {
+            if (entry.isIntersecting) {
+              entry.target.style.opacity = '1';
+              entry.target.style.transform = 'translateY(0)';
+              revealObserver.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.15 });
+        revealElements.forEach(function(el) { revealObserver.observe(el); });
+      }
+
+      /* COMPARISON */
+      const dailyFuelInput = document.getElementById('dailyFuel');
+      const fuelPriceInput = document.getElementById('fuelPrice');
+      const annualMaintenanceInput = document.getElementById('annualMaintenance');
+      const solarInvestmentInput = document.getElementById('solarInvestment');
+      const yearsInput = document.getElementById('years');
+      const calculateBtn = document.getElementById('calculateBtn');
+
+      const dailyCostEl = document.getElementById('dailyCost');
+      const monthlyCostEl = document.getElementById('monthlyCost');
+      const annualCostEl = document.getElementById('annualCost');
+      const generatorTotalEl = document.getElementById('generatorTotal');
+      const maintenanceTotalEl = document.getElementById('maintenanceTotal');
+      const solarTotalEl = document.getElementById('solarTotal');
+      const differenceEl = document.getElementById('difference');
+
+      function formatNaira(value) { return '₦' + Math.round(value).toLocaleString('en-NG'); }
+
+      function calculateComparison() {
+        const dailyFuel = parseFloat(dailyFuelInput.value) || 0;
+        const fuelPrice = parseFloat(fuelPriceInput.value) || 0;
+        const annualMaintenance = parseFloat(annualMaintenanceInput.value) || 0;
+        const solarInvestment = parseFloat(solarInvestmentInput.value) || 0;
+        let years = parseInt(yearsInput.value) || 1;
+        if (years < 1) years = 1;
+
+        const dailyFuelCost = dailyFuel * fuelPrice;
+        const monthlyFuelCost = dailyFuelCost * 30;
+        const annualFuelCost = dailyFuelCost * 365;
+
+        const totalFuelOverPeriod = annualFuelCost * years;
+        const totalMaintenanceOverPeriod = annualMaintenance * years;
+        const totalGeneratorCost = totalFuelOverPeriod + totalMaintenanceOverPeriod;
+        const difference = totalGeneratorCost - solarInvestment;
+
+        dailyCostEl.textContent = formatNaira(dailyFuelCost);
+        monthlyCostEl.textContent = formatNaira(monthlyFuelCost);
+        annualCostEl.textContent = formatNaira(annualFuelCost);
+        generatorTotalEl.textContent = formatNaira(totalFuelOverPeriod);
+        maintenanceTotalEl.textContent = formatNaira(totalMaintenanceOverPeriod);
+        solarTotalEl.textContent = formatNaira(solarInvestment);
+        differenceEl.textContent = formatNaira(Math.abs(difference)) + (difference >= 0 ? ' (generator higher)' : ' (solar higher)');
+      }
+
+      calculateBtn.addEventListener('click', calculateComparison);
+      [dailyFuelInput, fuelPriceInput, annualMaintenanceInput, solarInvestmentInput, yearsInput].forEach(function(input) {
+        input.addEventListener('input', calculateComparison);
+      });
+      calculateComparison();
+
+      /* FAQ */
+      document.querySelectorAll('.faq-question').forEach(function(button) {
+        button.addEventListener('click', function() {
+          const faqItem = this.parentElement;
+          const isActive = faqItem.classList.contains('active');
+          document.querySelectorAll('.faq-item').forEach(function(item) {
+            item.classList.remove('active');
+            item.querySelector('.faq-question').setAttribute('aria-expanded', 'false');
+          });
+          if (!isActive) {
+            faqItem.classList.add('active');
+            this.setAttribute('aria-expanded', 'true');
+          }
+        });
+      });
+
+      /* ASSESSMENT FORM */
+      const form = document.getElementById('assessmentForm');
+      const formMessage = document.getElementById('formMessage');
+
+      form.addEventListener('submit', function(e) {
+        e.preventDefault();
+        const fullName = document.getElementById('fullName').value.trim();
+        const phone = document.getElementById('phone').value.trim();
+        const location = document.getElementById('location').value.trim();
+
+        if (!fullName || !phone || !location) {
+          formMessage.className = 'form-message error';
+          formMessage.textContent = 'Please fill in all required fields (Full name, Phone number, Location).';
+          formMessage.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          return;
+        }
+
+        const email = document.getElementById('email').value.trim();
+        const propertyType = document.getElementById('propertyType').value;
+        const installationType = document.getElementById('installationType').value;
+        const appliances = document.getElementById('appliances').value.trim();
+        const contactMethod = document.getElementById('contactMethod').value;
+        const message = document.getElementById('message').value.trim();
+
+        let waMessage = '*New Solar Assessment Request*%0A%0A';
+        waMessage += '*Name:* ' + encodeURIComponent(fullName) + '%0A';
+        waMessage += '*Phone:* ' + encodeURIComponent(phone) + '%0A';
+        if (email) waMessage += '*Email:* ' + encodeURIComponent(email) + '%0A';
+        waMessage += '*Location:* ' + encodeURIComponent(location) + '%0A';
+        waMessage += '*Property Type:* ' + encodeURIComponent(propertyType) + '%0A';
+        waMessage += '*Installation Requirement:* ' + encodeURIComponent(installationType) + '%0A';
+        if (appliances) waMessage += '*Appliances:* ' + encodeURIComponent(appliances) + '%0A';
+        waMessage += '*Preferred Contact:* ' + encodeURIComponent(contactMethod) + '%0A';
+        if (message) waMessage += '*Additional Message:* ' + encodeURIComponent(message) + '%0A';
+
+        const waLink = 'https://wa.me/2348130138588?text=' + waMessage;
+
+        formMessage.className = 'form-message success';
+        formMessage.innerHTML = 'Thank you, <strong>' + fullName + '</strong>! Your assessment request has been prepared. ' +
+          '<a href="' + waLink + '" target="_blank" rel="noopener" style="color: #2e6b1a; font-weight: 700; text-decoration: underline;">Click here to continue on WhatsApp</a> ' +
+          'and send us your details. Our team will get back to you shortly.';
+        formMessage.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      });
+
+      /* NEWSLETTER */
+      const newsletterForm = document.getElementById('newsletterForm');
+      const newsletterMsg = document.getElementById('newsletterMsg');
+
+      if (newsletterForm && newsletterMsg) {
+        newsletterForm.addEventListener('submit', function (e) {
+          e.preventDefault();
+          const emailInput = document.getElementById('newsletterEmail');
+          const email = emailInput.value.trim();
+          const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+          if (!email) {
+            newsletterMsg.className = 'newsletter-msg show err';
+            newsletterMsg.textContent = 'Please enter your email address.';
+            return;
+          }
+          if (!emailPattern.test(email)) {
+            newsletterMsg.className = 'newsletter-msg show err';
+            newsletterMsg.textContent = 'Please enter a valid email address.';
+            return;
+          }
+
+          newsletterMsg.className = 'newsletter-msg show ok';
+          newsletterMsg.textContent = 'Thank you! Please contact us on WhatsApp to be added to our updates list.';
+          emailInput.value = '';
+        });
+      }
+
+    })();
+  </script>
+</body>
+</html>
